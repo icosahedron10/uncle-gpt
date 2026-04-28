@@ -1,0 +1,12 @@
+{
+  "name": "uncle-gpt",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/mobile"
+  ],
+  "scripts": {
+    "dev:api": "cd apps/api && python -m uvicorn uncle_gpt_api.main:app --host 127.0.0.1 --port 8787 --reload",
+    "test": "python -m pytest apps/api/tests"
+  }
+}

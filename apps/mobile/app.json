@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Uncle GPT",
+    "slug": "uncle-gpt",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "local.unclegpt.app"
+    },
+    "android": {
+      "package": "local.unclegpt.app"
+    }
+  }
+}
+
